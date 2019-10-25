@@ -4,4 +4,4 @@ Are you still worried about the waste products in your house?If they occupy most
 
 # Any Problem?
 
-if you find some bugs or have advice,please contact us:chrisaddfocus@gmail.com
+if you find some bugs or have advice,please contact us:chrisaddfocus1022@gmail.com
